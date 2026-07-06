@@ -1,0 +1,12 @@
+# Sensitive Configuration
+config.js
+
+# OS generated files (Ye zaroori hai, taaki Mac/Windows ki faltu files na jayein)
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Node modules (Agar future mein kabhi Node.js use karega toh)
+node_modules/
+dist/
+.env
