@@ -10,3 +10,5 @@ Desktop.ini
 node_modules/
 dist/
 .env
+
+.wrangler/
