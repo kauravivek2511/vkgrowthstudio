@@ -22,7 +22,7 @@ var SITE_CONFIG = {
   areasServedText: "Remote-first, serving clients across the UAE, UK, US, Europe & Australia",
 
   // Founder's LinkedIn — used in the Founder section
-  linkedinUrl: "https://www.linkedin.com/in/vivekkaura",
+  linkedinUrl: "https://www.linkedin.com/in/vivek-kaura",
 
   // Optional: point this at a real endpoint (Formspree, a serverless
   // function, etc.) to also save leads server-side. Leave blank to
