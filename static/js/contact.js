@@ -1,5 +1,5 @@
-// Paste your free key from web3forms.com between the quotes (safe to be public).
-const WEB3FORMS_KEY = "";
+
+const WEB3FORMS_KEY = "48e4989e-4941-4152-bbda-0bffbdeb32f7";
 document.addEventListener("DOMContentLoaded", () => {
   const form = document.getElementById("contactForm");
   if (!form) return;
