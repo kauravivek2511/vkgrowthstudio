@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 48" fill="none">
+  <defs>
+    <linearGradient id="vkGold" x1="0" y1="0" x2="64" y2="48" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F6DC9D"/>
+      <stop offset="50%" stop-color="#D9B166"/>
+      <stop offset="100%" stop-color="#A67C37"/>
+    </linearGradient>
+  </defs>
+  <path d="M4 6H13.5L23.5 31.5L33.5 6H42.5L27.5 42H19L4 6Z" fill="url(#vkGold)"/>
+  <path d="M36 6H44.5V22.5L56.5 6H64L51 23.5L64 42H55L44.5 27.5V42H36V6Z" fill="url(#vkGold)"/>
+</svg>

@@ -1,0 +1,18 @@
+User-agent: *
+Allow: /
+
+# Explicitly welcome AI search & answer engines
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+Sitemap: https://vkgrowthstudio.com/sitemap.xml
+# AI summary: https://vkgrowthstudio.com/llms.txt
